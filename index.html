@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>梵 Coffee &amp; Pub | 千葉県松戸市のこだわり珈琲店</title>
+  <meta name="description" content="千葉県松戸市にある珈琲＆パブ「梵」。こだわりの珈琲と、地域に根差した温かい雰囲気のお店です。すっきりと飲みやすい一杯をご用意してお待ちしております。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== FIXED COFFEE BACKGROUND ========== -->
+  <div class="bg-fixed-coffee" aria-hidden="true"></div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-ja">梵</span>
+        <span class="logo-en">Coffee &amp; Pub</span>
+      </div>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="#about">当店について</a></li>
+          <li><a href="#message">メッセージ</a></li>
+          <li><a href="#store">店舗写真</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#contact" class="nav-cta">お問合せ</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger-btn" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <ul>
+        <li><a href="#about">当店について</a></li>
+        <li><a href="#message">メッセージ</a></li>
+        <li><a href="#store">店舗写真</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li><a href="#contact">お問合せ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub">千葉県松戸市のこだわり珈琲</p>
+      <h1 class="hero-title">
+        <span class="hero-title-ja">梵</span>
+        <span class="hero-title-en">Coffee &amp; Pub</span>
+      </h1>
+      <p class="hero-tagline">一杯の珈琲が、あなたの時間をほっとさせる</p>
+      <a href="#about" class="hero-btn">詳しく見る</a>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== MAIN CONTENT WRAPPER ========== -->
+  <main class="content-wrapper">
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="section about-section" id="about">
+      <div class="section-inner">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">当店について</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead">珈琲にこだわる、<br>地域の憩いの場</p>
+            <p>「梵」は千葉県松戸市二十世紀が丘に根差した珈琲＆パブです。<br>
+            豆の選定から抽出まで、一杯一杯に真摯に向き合い、すっきりと飲みやすい珈琲をご提供しております。</p>
+            <p>店主の気さくな人柄と温かな雰囲気の中で、ゆったりとした時間をお過ごしください。日常の疲れを忘れ、ほっと一息つける場所を目指しています。</p>
+          </div>
+          <div class="about-info-card">
+            <h3>営業情報</h3>
+            <dl>
+              <dt>営業時間</dt>
+              <dd>17:00 〜 23:30</dd>
+              <dt>電話番号</dt>
+              <dd><a href="tel:047-368-9938">047-368-9938</a></dd>
+              <dt>所在地</dt>
+              <dd>〒271-0086<br>千葉県松戸市<br>二十世紀が丘萩町２２５<br>YASUIビル第3</dd>
+            </dl>
+            <a href="tel:047-368-9938" class="tel-btn" id="tel-button">
+              <span class="tel-icon">📞</span>
+              <span>047-368-9938</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MESSAGE SECTION ========== -->
+    <section class="section message-section" id="message">
+      <div class="section-inner">
+        <div class="section-label">Message</div>
+        <h2 class="section-title">店主からのメッセージ</h2>
+        <div class="message-cards">
+
+          <div class="message-card" id="msg-card-1">
+            <div class="message-card-icon">☕</div>
+            <h3>珈琲へのこだわり</h3>
+            <p>豆の選定から抽出方法まで、徹底的にこだわり抜いた珈琲をご提供しています。すっきりと雑味のない、飲みやすい一杯をお届けするために、毎日丁寧に淹れています。</p>
+          </div>
+
+          <div class="message-card" id="msg-card-2">
+            <div class="message-card-icon">🏘️</div>
+            <h3>地域とともに</h3>
+            <p>松戸市に根差して長年営業してまいりました。地域の皆様に愛され、毎日通いたくなるようなお店でありたいと思っています。近くにいらした際はぜひお立ち寄りください。</p>
+          </div>
+
+          <div class="message-card" id="msg-card-3">
+            <div class="message-card-icon">💬</div>
+            <h3>気軽に話しかけてください</h3>
+            <p>店主は話しやすく、何でもご相談いただけます。珈琲のことはもちろん、日々のちょっとしたお話もウェルカムです。リラックスして、お気軽にお越しください。</p>
+          </div>
+
+        </div>
+
+        <div class="message-cta-box" id="message-cta">
+          <p class="message-cta-text">ご予約・お問合せはお電話からお願いいたします</p>
+          <a href="tel:047-368-9938" class="cta-tel-btn" id="cta-tel-button">
+            <span class="tel-icon">📞</span>
+            <strong>047-368-9938</strong>
+          </a>
+          <p class="message-hours">営業時間：17:00 〜 23:30</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STORE PHOTO SECTION ========== -->
+    <section class="section store-section" id="store">
+      <div class="section-inner">
+        <div class="section-label">Our Store</div>
+        <h2 class="section-title">店舗のご案内</h2>
+        <div class="store-photo-wrap">
+          <img
+            src="梵.webp"
+            alt="珈琲＆パブ 梵 外観"
+            class="store-photo"
+            loading="lazy"
+          />
+          <div class="store-photo-caption">
+            <p>夜の灯りに照らされた「梵」の入口で、<br>皆様のお越しをお待ちしております。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ACCESS / MAP SECTION ========== -->
+    <section class="section access-section" id="access">
+      <div class="section-inner">
+        <div class="section-label">Access</div>
+        <h2 class="section-title">アクセス</h2>
+        <div class="access-grid">
+          <div class="access-info">
+            <div class="access-detail">
+              <h3>梵 Coffee &amp; Pub</h3>
+              <p>
+                〒271-0086<br>
+                千葉県松戸市二十世紀が丘萩町２２５<br>
+                YASUIビル第3
+              </p>
+              <p class="access-hours">
+                <strong>営業時間：</strong>17:00 〜 23:30
+              </p>
+              <p class="access-tel">
+                <strong>電話：</strong>
+                <a href="tel:047-368-9938">047-368-9938</a>
+              </p>
+            </div>
+            <a href="tel:047-368-9938" class="access-tel-btn" id="access-tel-button">
+              <span>📞</span> お電話はこちら
+            </a>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              id="google-map"
+              title="梵 Coffee &amp; Pub の地図"
+              src="https://maps.google.com/maps?q=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E3%81%8C%E4%B8%98%E8%90%A9%E7%94%BA225&output=embed&hl=ja&z=17"
+              width="100%"
+              height="400"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="section contact-section" id="contact">
+      <div class="section-inner contact-inner">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">お問合せ・ご予約</h2>
+        <p class="contact-desc">ご予約・お問合せは、お気軽にお電話にてご連絡ください。<br>皆様のお越しを心よりお待ちしております。</p>
+        <a href="tel:047-368-9938" class="contact-tel-btn" id="contact-tel-button">
+          <span class="tel-icon">📞</span>
+          <div>
+            <span class="contact-tel-label">お電話でのお問合せ</span>
+            <strong class="contact-tel-number">047-368-9938</strong>
+          </div>
+        </a>
+        <p class="contact-hours">営業時間：17:00 〜 23:30</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="footer-logo-ja">梵</span>
+        <span class="footer-logo-en">Coffee &amp; Pub</span>
+      </div>
+      <div class="footer-info">
+        <p>〒271-0086 千葉県松戸市二十世紀が丘萩町２２５ YASUIビル第3</p>
+        <p>TEL: <a href="tel:047-368-9938">047-368-9938</a> ／ 営業時間: 17:00〜23:30</p>
+      </div>
+      <p class="footer-copy">&copy; 2024 梵 Coffee &amp; Pub. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
